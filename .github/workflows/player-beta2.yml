@@ -1,0 +1,25 @@
+name: Publish verified YUXU Player 5.0 Beta 2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/player-beta2.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Download and verify public player archive
+        run: |
+          set -eu
+          file=YUXU-5.0-Beta2-Player-Win64.zip
+          curl --fail --location --retry 2 --max-time 120 --proto '=https' -o "$file" "https://yuxu-launcher.pipedpassionflower32.chatgpt.site/$file"
+          echo "c063f2c6e824898574b50ec9720441cbfbbe48585bd042974e7c25ea4195676b  $file" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          unzip -tq "$file"
+      - name: Publish player preview only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v5.0.0-beta.2 YUXU-5.0-Beta2-Player-Win64.zip SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title '羽序啟動器 5.0 Beta 2｜玩家版' --notes 'Windows x64 公開測試版。新增初次遊玩引導、遊戲效能報告及 Beta 1 版本回復。請下載玩家版 ZIP 完整解壓到新資料夾，執行 YUXU-Launcher.exe。需正版 Minecraft Java 帳號，無需 Modrinth。尚未簽章，請保留系統防護。'
