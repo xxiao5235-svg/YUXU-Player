@@ -1,39 +1,24 @@
-# YUXU PLAYER
-### 羽序｜Minecraft 官方啟動器
+# 羽序啟動器 YUXU 5.0 Beta 2
 
-羽序專屬 Minecraft 遊戲管理工具，提供模組完整性檢查、
-檔案修復、伺服器狀態查詢及遊戲環境設定功能。
+[下載 Windows x64 玩家版 ZIP](https://github.com/xxiao5235-svg/YUXU-Player/releases/download/v5.0.0-beta.2/YUXU-5.0-Beta2-Player-Win64.zip) · [版本紀錄與校驗檔](https://github.com/xxiao5235-svg/YUXU-Player/releases/tag/v5.0.0-beta.2) · [歷史版本](https://github.com/xxiao5235-svg/YUXU-Player/releases)
 
-## 下載中心
+公開測試版，尚未簽章。支援 Minecraft Java 1.20.1、Forge 47.4.0、Prehistoric World 51.0.0。房主工具另行管理。
 
-[下載最新版本](https://github.com/xxiao5235-svg/YUXU-Player/releases/latest)
+## 安裝與更新
 
-[歷史版本](https://github.com/xxiao5235-svg/YUXU-Player/releases)
+1. 關閉舊版與遊戲，預留至少 10 GB。將玩家版 ZIP 完整解壓到新資料夾，保留舊版。
+2. 執行 YUXU-Launcher.exe，記憶體與畫質先保持自動。無需安裝 Modrinth。
+3. 使用 Radmin VPN 的玩家先加入房主指定網路，填入房主 IPv4。留空可進主選單。私人伺服器仍需白名單資格。
+4. 按「一鍵啟動」，透過瀏覽器登入擁有遊戲的 Microsoft 帳號。請勿關閉系統防護。
+5. 退出後可查看「遊戲報告」。回報問題時請遮蔽個人資料、驗證碼和登入網址。
 
-## 主要功能
+## 更新紀錄
 
-- 模組完整性檢查
-- 批次修復與驗證
-- 伺服器即時狀態查詢
-- 硬體資訊與效能建議
-- 遊戲畫質設定與還原
-- Discord 社群整合
-- 線上版本檢查
+- Beta 2 新增初次遊玩引導、遊戲期間 CPU 與記憶體取樣、本機報告、優化建議及建立 Beta 1 副本。
+- Beta 1 引入自動畫質與預設關閉光影，提供復原設定。
+- 保留模組核對修復、啟動前健檢、伺服器狀態查詢和正版登入。更新仍需手動下載。
 
-## 遊戲環境
-
-| 項目 | 版本 |
-| --- | --- |
-| Minecraft Java Edition | 1.20.1 |
-| Forge | 47.4.0 |
-| Prehistoric World | 51.0.0 |
-| YUXU Player | 4.0.0 |
-
-## 系統環境
-
-- Windows 10 / 11 64-bit
-- Modrinth App
-- Radmin VPN
+SHA-256 `c063f2c6e824898574b50ec9720441cbfbbe48585bd042974e7c25ea4195676b`
 
 ## 版本維護
 
